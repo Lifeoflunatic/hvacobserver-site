@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The HVAC Observer — DFW Competitor Moves, every Monday</title>
+<meta name="description" content="A weekly, source-linked brief on meaningful moves by 10 local competitors, for residential HVAC company owners in Dallas–Fort Worth. $349/month. Start with a one-time $149 baseline issue.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #f7f3ea;
+    --paper-deep: #efe9db;
+    --ink: #1c1a17;
+    --ink-soft: #4c4741;
+    --rule: #1c1a17;
+    --hairline: #c9c1b0;
+    --accent: #8c2318; /* oxblood — masthead rules, numerals, the ad box */
+    --mono: "IBM Plex Mono", "Courier New", monospace;
+    --serif-display: "Libre Caslon Display", "Georgia", serif;
+    --serif-strong: "Libre Caslon Text", "Georgia", serif;
+    --serif-text: "Newsreader", "Georgia", serif;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--serif-text);
+    font-size: 1.125rem;
+    line-height: 1.6;
+    /* faint paper grain */
+    background-image:
+      radial-gradient(ellipse at 50% -20%, rgba(255,255,255,.55), rgba(255,255,255,0) 60%),
+      repeating-linear-gradient(0deg, rgba(28,26,23,.015) 0 1px, transparent 1px 3px);
+  }
+
+  .sheet {
+    max-width: 46rem;
+    margin: 0 auto;
+    padding: 0 1.25rem 4rem;
+  }
+
+  /* ---------- masthead ---------- */
+  .topline {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: .8rem 0 .55rem;
+    border-bottom: 1px solid var(--ink);
+    font-family: var(--mono);
+    font-size: .68rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+
+  header.masthead { text-align: center; }
+
+  .masthead h1 {
+    font-family: var(--serif-display);
+    font-weight: 400;
+    font-size: clamp(2.2rem, 8vw, 4.4rem);
+    letter-spacing: .01em;
+    line-height: 1.05;
+    padding: 1.4rem 0 .9rem;
+  }
+  .masthead h1 .the {
+    display: block;
+    font-family: var(--serif-strong);
+    font-size: .3em;
+    font-weight: 700;
+    letter-spacing: .38em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: .35rem;
+  }
+
+  .double-rule {
+    border: 0;
+    border-top: 3px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    height: 6px;
+    background: transparent;
+  }
+
+  .dateline {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: .35rem 1.1rem;
+    padding: .6rem 0;
+    border-bottom: 1px solid var(--ink);
+    font-family: var(--mono);
+    font-size: .7rem;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+  }
+  .dateline span + span::before { content: "·"; margin-right: 1.1rem; color: var(--accent); }
+
+  /* ---------- lede ---------- */
+  .lede {
+    padding: 2.6rem 0 1.4rem;
+    text-align: center;
+  }
+  .lede h2 {
+    font-family: var(--serif-strong);
+    font-weight: 700;
+    font-size: clamp(1.5rem, 4.6vw, 2.1rem);
+    line-height: 1.25;
+    max-width: 34ch;
+    margin: 0 auto;
+  }
+  .lede p.offer {
+    font-style: italic;
+    font-size: 1.2rem;
+    color: var(--ink-soft);
+    max-width: 52ch;
+    margin: 1.2rem auto 0;
+  }
+
+  .cta-row { text-align: center; padding: 1.4rem 0 2.4rem; }
+  a.cta {
+    display: inline-block;
+    font-family: var(--mono);
+    font-size: .85rem;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    color: var(--paper);
+    background: var(--ink);
+    text-decoration: none;
+    padding: .95rem 1.6rem;
+    border: 1px solid var(--ink);
+    transition: background .15s ease, color .15s ease;
+  }
+  a.cta:hover, a.cta:focus-visible { background: var(--accent); border-color: var(--accent); }
+  .cta-sub {
+    display: block;
+    margin-top: .7rem;
+    font-size: .95rem;
+    font-style: italic;
+    color: var(--ink-soft);
+  }
+
+  /* ---------- sections ---------- */
+  section { padding: 2.2rem 0 0; }
+
+  .kicker {
+    font-family: var(--mono);
+    font-size: .7rem;
+    letter-spacing: .22em;
+    text-transform: uppercase;
+    color: var(--accent);
+    border-top: 1px solid var(--ink);
+    padding-top: .55rem;
+    margin-bottom: 1.1rem;
+  }
+
+  h3.section-title {
+    font-family: var(--serif-strong);
+    font-weight: 700;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+
+  /* numbered items, research-note style */
+  ol.items { list-style: none; counter-reset: item; }
+  ol.items li {
+    counter-increment: item;
+    position: relative;
+    padding: 0 0 1.05rem 3rem;
+  }
+  ol.items li::before {
+    content: counter(item) ".";
+    position: absolute;
+    left: 0;
+    top: .1rem;
+    font-family: var(--serif-strong);
+    font-weight: 700;
+    font-size: 1.3rem;
+    color: var(--accent);
+    font-variant-numeric: lining-nums;
+  }
+  ol.items li strong { font-weight: 600; }
+
+  .never p { margin-bottom: .9rem; max-width: 62ch; }
+  .never p.kicker { max-width: none; }
+
+  /* ---------- price box: set like a classified ad ---------- */
+  .adbox {
+    margin: 2.6rem 0 0;
+    border: 3px double var(--accent);
+    padding: 1.7rem 1.6rem 1.6rem;
+    background: var(--paper-deep);
+    text-align: center;
+  }
+  .adbox .kicker { border-top: 0; padding-top: 0; margin-bottom: .8rem; }
+  .adbox .price-line {
+    font-family: var(--serif-strong);
+    font-weight: 700;
+    font-size: clamp(1.7rem, 5.5vw, 2.4rem);
+    line-height: 1.15;
+  }
+  .adbox .price-line small {
+    display: block;
+    font-family: var(--serif-text);
+    font-weight: 400;
+    font-style: italic;
+    font-size: 1.05rem;
+    color: var(--ink-soft);
+    margin-top: .5rem;
+  }
+  .adbox p.terms { margin-top: 1rem; font-size: 1.02rem; max-width: 48ch; margin-left: auto; margin-right: auto; }
+  .adbox hr { border: 0; border-top: 1px solid var(--hairline); margin: 1.2rem auto; width: 5rem; }
+
+  /* ---------- subject-line specimen ---------- */
+  .specimen {
+    margin-top: 2.6rem;
+    border: 1px solid var(--hairline);
+    background: #fffdf7;
+    padding: 1.1rem 1.2rem;
+    font-family: var(--mono);
+    font-size: .85rem;
+    line-height: 1.55;
+    overflow-x: auto;
+  }
+  .specimen .from { color: var(--ink-soft); }
+  .specimen .subject { font-weight: 500; }
+  .specimen-caption {
+    font-size: .92rem;
+    font-style: italic;
+    color: var(--ink-soft);
+    margin-top: .55rem;
+  }
+
+  /* ---------- brief-item specimen ---------- */
+  .item-specimen {
+    border: 1px solid var(--hairline);
+    background: #fffdf7;
+    padding: 1.4rem 1.5rem 1.2rem;
+    box-shadow: 3px 3px 0 var(--paper-deep);
+  }
+  .item-specimen .item {
+    position: relative;
+    padding-left: 2.4rem;
+  }
+  .item-specimen .item .num {
+    position: absolute;
+    left: 0;
+    top: .05rem;
+    font-family: var(--serif-strong);
+    font-weight: 700;
+    font-size: 1.3rem;
+    color: var(--accent);
+  }
+  .item-specimen .why {
+    font-style: italic;
+    color: var(--ink-soft);
+    margin-top: .55rem;
+  }
+  .item-specimen .source {
+    font-family: var(--mono);
+    font-size: .78rem;
+    color: var(--ink-soft);
+    margin-top: .7rem;
+  }
+
+  /* ---------- byline / footer ---------- */
+  .byline {
+    margin-top: 3rem;
+    border-top: 3px solid var(--rule);
+    padding-top: 1.4rem;
+    display: flex;
+    gap: 1.3rem;
+    align-items: flex-start;
+  }
+  .byline .photo {
+    flex: 0 0 84px;
+    width: 84px;
+    height: 84px;
+    border-radius: 50%;
+    border: 1px solid var(--hairline);
+    background: var(--paper-deep);
+    display: grid;
+    place-items: center;
+    font-family: var(--mono);
+    font-size: .6rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    overflow: hidden;
+  }
+  .byline .photo img { width: 100%; height: 100%; object-fit: cover; }
+  .byline p { margin-bottom: .8rem; }
+
+  footer.colophon {
+    margin-top: 2.4rem;
+    border-top: 1px solid var(--ink);
+    padding-top: .8rem;
+    font-family: var(--mono);
+    font-size: .72rem;
+    letter-spacing: .04em;
+    color: var(--ink-soft);
+    text-align: center;
+    line-height: 1.9;
+  }
+  footer.colophon a { color: inherit; }
+
+  a { color: var(--accent); }
+
+  @media (max-width: 540px) {
+    body { font-size: 1.06rem; }
+    .dateline { flex-direction: column; gap: .15rem; }
+    .dateline span + span::before { content: none; }
+    ol.items li { padding-left: 2.3rem; }
+    .byline { flex-direction: column; align-items: center; text-align: center; }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .masthead, .lede, .cta-row { animation: settle .6s ease both; }
+    .lede { animation-delay: .08s; }
+    .cta-row { animation-delay: .16s; }
+    @keyframes settle {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: none; }
+    }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <div class="topline">
+    <span>Dallas–Fort&nbsp;Worth edition</span>
+    <span>Published every Monday</span>
+  </div>
+
+  <header class="masthead">
+    <h1><span class="the">The</span>HVAC&nbsp;Observer</h1>
+  </header>
+  <hr class="double-rule">
+  <div class="dateline">
+    <span>Vol. I</span>
+    <span>Competitor moves, with sources</span>
+    <span>By email only</span>
+  </div>
+
+  <section class="lede">
+    <h2>A weekly, source-linked brief on what your local competitors changed.</h2>
+    <p class="offer">Every Monday, The HVAC Observer sends owners of residential HVAC companies a source-linked brief on meaningful moves by 10 local competitors. $349 a month — you do nothing but read it.</p>
+  </section>
+
+  <div class="cta-row">
+    <a class="cta" href="mailto:harshil@hvacobserver.com?subject=Baseline%20issue%20for%20my%20company">Ask for your $149 baseline issue</a>
+    <span class="cta-sub">One email. Delivered within one business day. Credited to your first month.</span>
+  </div>
+
+  <section>
+    <p class="kicker">§ 1 — What you get</p>
+    <ol class="items">
+      <li><strong>10 named local competitors, watched weekly</strong> — their public pages (home, offers, services, careers) plus public ad-library and review signals where reliably accessible.</li>
+      <li><strong>One 2-page brief in your inbox every Monday morning.</strong> Numbered items, plain language.</li>
+      <li><strong>An evidence sheet with every issue</strong> — each claim listed with its source link and capture timestamp. You can check any line yourself.</li>
+      <li><strong>Honest labeling.</strong> Observed facts are separated from possible implications. First-time entries are marked as baselines, not "changes". Anything not publicly visible is labeled "not observed" — never guessed.</li>
+      <li><strong>One scope correction per month</strong> — swap a competitor or a page by replying to the email.</li>
+    </ol>
+  </section>
+
+  <section>
+    <p class="kicker">§ 2 — How an item reads</p>
+    <div class="item-specimen">
+      <div class="item">
+        <span class="num">1.</span>
+        <p><strong>Total Air &amp; Heat</strong> (Plano) — Advertises up to a $1,700 rebate on new Carrier systems with an install-by date of Aug 31, and utility incentives up to $3,000 for homes while funds last.</p>
+        <p class="why">Why it may matter: both offers carry Aug 31 end dates, so their September offer set is likely to change.</p>
+        <p class="source">Source: totalair.com/special-offers (captured Aug 30, 2026)</p>
+      </div>
+    </div>
+    <p class="specimen-caption">An item from a real Plano baseline issue, August 30, 2026. Every item reads like this: the fact, one line on why it may matter, and the public source with its capture date. Every issue is checked line by line before it sends; the evidence sheet lets you re-check any line yourself.</p>
+  </section>
+
+  <section class="never">
+    <p class="kicker">§ 3 — What the Observer never does</p>
+    <p>No phone calls or meetings — everything runs by email. No access to your systems, accounts, or ad spend. No mystery shopping and no contacting your competitors. No guesses about anyone's intent or revenue. No marketing recommendations — the brief reports what changed, with sources, and one line on why it may matter. That's the whole job, done carefully.</p>
+  </section>
+
+  <section>
+    <p class="kicker">§ 4 — Price</p>
+    <div class="adbox">
+      <p class="kicker">Start here</p>
+      <p class="price-line">$149 baseline issue<small>the current picture of all 10 competitors — offers, pricing, services, hiring — with a source for every line, delivered within one business day</small></p>
+      <hr>
+      <p class="price-line">Then $349/month<small>no contract — cancel anytime; the $149 is credited to your first month</small></p>
+      <p class="terms">No dashboard. No software to log into. No ad spend. Just what your competitors did this week, with sources.</p>
+      <p class="terms"><strong>The guarantee:</strong> if your Monday brief is ever late, or a cited claim is ever wrong, that month is free.</p>
+    </div>
+
+    <div class="specimen" role="img" aria-label="Sample email subject line">
+      <div class="from">From: The HVAC Observer</div>
+      <div class="subject">Subject: DFW Competitor Moves — Sept 1: [Competitor] dropped tune-up price to $69.</div>
+    </div>
+    <p class="specimen-caption">A sample subject line. The name in brackets is one of the ten companies you choose.</p>
+  </section>
+
+  <section>
+    <p class="kicker">§ 5 — Who writes it</p>
+    <div class="byline">
+      <div class="photo"><!-- replace with <img src="harshil.jpg" alt="Harshil Patel"> -->Photo</div>
+      <div>
+        <p><strong>Harshil Patel.</strong> &ldquo;I send residential HVAC company owners a source-linked brief on meaningful moves by 10 local competitors every Monday for $349/month &mdash; you do nothing but read it.&rdquo;</p>
+        <p>Every issue carries one name &mdash; mine. If a claim is ever wrong, you know exactly who answers for it. No account managers, no hand-offs. Published by The HVAC Observer LLP, [registered address]. Reply to any issue and I answer within one business day.</p>
+        <p><a href="mailto:harshil@hvacobserver.com">harshil@hvacobserver.com</a></p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="colophon">
+    The HVAC Observer is published by The HVAC Observer LLP, [registered address].<br>
+    Every claim in every issue carries a public source and a capture date.
+  </footer>
+
+</div>
+</body>
+</html>
